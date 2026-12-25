@@ -1,0 +1,55 @@
+.features .containet {
+    width: 1440px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: row;
+    gap: 24px;
+}
+
+.features-h2 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.11111;
+    letter-spacing: 0.02em;
+}
+.feature-ul-icon{
+    border: 1px solid var(--light-slate);
+    border-radius: 4px;
+    width: 264px;
+    height: 112px;
+    background: var(--cloud);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.features-ul {
+    display: flex;
+      gap: 24px;
+}
+
+.features-ul-link {
+    width: 264px;
+
+}
+
+.features-h3 {
+ margin: 8px 0 8px;
+ padding: 0;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+}
+
+.feateres-p {
+margin: 0;
+padding: 0;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}
