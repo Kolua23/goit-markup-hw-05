@@ -101,6 +101,10 @@ padding-block: 8px;
 padding-inline: 16px;
 width: 264px;
 height: 40px;
+box-sizing: border-box;
+    height: 40px;
+    padding-block: 0;
+
 outline: transparent;
 
 transition:border-color 250ms ease-in-out;

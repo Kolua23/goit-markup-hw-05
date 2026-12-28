@@ -420,72 +420,66 @@
 
         </div>
         
-        <div class="backdrop is-open">
-    
-            <div id="modal" class="modal">
-                <button class="modal-btn" type="button" aria-label="close">
-                    <svg width="8" height="8">
-                        <use href="./images/icons.svg#exit"></use>
-                    </svg>
-                </button>
-                <p class="madal-p">Leave your contacts and we will call you back</p>
-    
-                <form class="modal-form" name="review-form">
-                    <div class="modal-formfield">
-                        <label class="modal-form-label" for="user_name">Name</label>
-                        <div class="madal-form-wrapper">
-                            <input class="modal-form-input" type="text" id="user_name" name="user_name">
-                            <svg class="modal-form-icon" width="18" height="24">
-                                <use href="./images/icons.svg#name"></use>
-                            </svg>
-                        </div>
-                        <label class="modal-form-label" for=""user_email">Email</label>
-                        <div class="madal-form-wrapper">
-                            <input class="modal-form-input" type="email" id="user_email" name="user_email">
-                            <svg class="modal-form-icon" width="18" height="24">
-                                <use href="./images/icons.svg#image"></use>
-                            </svg>
-                        </div>
-                        <label class="modal-form-label" for="user_tel">Phone</label>
-                        <div class="madal-form-wrapper">
-                            <input class="modal-form-input" type="tel" id="user_tel" name="user_tel">
-                            <svg class="modal-form-icon" width="18" height="24">
-                                <use href="./images/icons.svg#tel"></use>
-                            </svg>
-                        </div>
-    
-                        <div class="madal-form-field">
-                            <label class="modal-form-label" for="user_comment">Comment</label>
-                            <textarea class="madal-form-text" 
-                            id="user_comment"
-                             name="user_comment"
-                            placeholder="Text input"
-                            cols="5"
-                            ></textarea>
-                        </div>
-                 
-                        <div class="madal-form-checkbox">
-                            <input class="checkbox sr-only" type="checkbox" name="user_policy" id="user_policy" />
-                            <label class="checkbox-labal" for="user_policy">
-                                <span class="checkbox-span">
-                                    <svg class="checkbox-icon" width="10" height="9">
-                                        <use href="./images/icons.svg#check-mark" />
-                                    </svg>
-                                </span>
-                                <span>I accept the terms and conditions of the <a href="#">Privacy Policy</a></span>
-                            </label>
-                        </div> 
-    
-    
-                        <button class="madal-btm" type="submit">Send</button>
-    
-    
-                    </div>
-                </form>
-            </div>
-    
-        </div>
     </footer>
+    <div id="modal" class="backdrop is-open">
+
+        <div  class="modal">
+            <button class="modal-btn" type="button" aria-label="close">
+                <svg width="8" height="8">
+                    <use href="./images/icons.svg#exit"></use>
+                </svg>
+            </button>
+            <p class="madal-p">Leave your contacts and we will call you back</p>
+
+         <form class="modal-form" name="review-form">
+    <div class="modal-formfield">
+        <label class="modal-form-label" for="user_name">Name</label>
+        <div class="madal-form-wrapper">
+            <input class="modal-form-input" type="text" id="user_name" name="user_name">
+            <svg class="modal-form-icon" width="18" height="24">
+                <use href="./images/icons.svg#name"></use>
+            </svg>
+        </div>
+
+        <label class="modal-form-label" for="user_tel">Phone</label>
+        <div class="madal-form-wrapper">
+            <input class="modal-form-input" type="tel" id="user_tel" name="user_tel">
+            <svg class="modal-form-icon" width="18" height="24">
+                <use href="./images/icons.svg#tel"></use>
+            </svg>
+        </div>
+
+        <label class="modal-form-label" for="user_email">Email</label>
+        <div class="madal-form-wrapper">
+            <input class="modal-form-input" type="email" id="user_email" name="user_email">
+            <svg class="modal-form-icon" width="18" height="24">
+                <use href="./images/icons.svg#image"></use>
+            </svg>
+        </div>
+
+        <div class="madal-form-field">
+            <label class="modal-form-label" for="user_comment">Comment</label>
+            <textarea class="madal-form-text" id="user_comment" name="user_comment" placeholder="Text input"></textarea>
+        </div>
+
+        <div class="madal-form-checkbox">
+            <input class="checkbox sr-only" type="checkbox" name="user_policy" id="user_policy">
+            <label class="checkbox-labal" for="user_policy">
+                <span class="checkbox-span">
+                    <svg class="checkbox-icon" width="10" height="8">
+                        <use href="./images/icons.svg#check-mark"></use>
+                    </svg>
+                </span>
+                <span class="checkbox-text">I accept the terms and conditions of the <a class="policy-link" href="#">Privacy Policy</a></span>
+            </label>
+        </div>
+
+        <button class="madal-btm" type="submit">Send</button>
+    </div>
+</form>
+        </div>
+
+    </div>
 
 
 </body>

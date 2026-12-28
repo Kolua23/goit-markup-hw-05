@@ -4,17 +4,17 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(67, 68, 85,0.4);
+    background-color: rgba(46, 47, 66, 0.4);
     opacity: 0;
     visibility: hidden;
-    pointer-events: none ;
-    transition: 300ms ease-in-out 300ms;
-    transition-property:opacity ,visibility;
+    pointer-events: none;
+    transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1),
+        visibility 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .backdrop.is-open{
-     opacity: 1;
-    visibility:visible;
-    pointer-events:initial ;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
     transition-delay: 0ms;
 }
 .modal {
@@ -22,7 +22,7 @@
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translateX(-40%) translateY(-70%);
+    transform: translate(-50%,-50%);
    border-radius: 4px;
  padding-block: 72px 24px;
  padding-inline: 24px;
@@ -30,8 +30,7 @@ width: 408px;
 height: 582px;
 box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.12), 0 2px 1px 0 rgba(0, 0, 0, 0.2);
 background: #fcfcfc;
- transition: 300ms ease-in-out 0ms;
-    transition-property: transform;
+ transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
   }
 .backdrop.is-open .modal{
      transform: translateX(-40%) translateY(-50%);
@@ -51,17 +50,22 @@ background: #e7e9fc;
 display: inline-flex;
 align-items: center;
 justify-content: center;
-transition: color ,border,background-color 250ms ease-in-out;
+ color: #2e2f42;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+        border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+
 
 }
 .modal-btn svg{
     color: #2e2f42;
   fill: currentColor;
+   transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .modal-btn:hover,
 .modal-btn:focus {
-border: 1px solid #404bbf;
-background: #404bbf;
+ background-color: #404bbf;
+    border-color: transparent;
+    color: #ffffff;
 }
 .modal-btn:hover svg,
 .modal-btn:focus svg{
@@ -87,9 +91,10 @@ color: #2e2f42;
     margin-top: 24px;
 }
 .modal-form-label {
+    display: block;
     margin-top: 4px;
     font-size: 12px;
-    line-height: 1.16667;
+    line-height: 1.17;
     letter-spacing: 0.04em;
     color: #8e8f99;
 }
@@ -109,28 +114,33 @@ padding-block: 8px;
 padding-inline: 38px;
 width: 100%;
 height: 40px;
+ background-color: transparent;
 outline: transparent;
 transition: border 250ms ease-in-out;
 }
 
-.modal-form-input:focus {
+.modal-form-input:focus,
+.madal-form-text:focus {
     border: 1px solid #4d5ae5;
 }
 .modal-form-icon {
     position: absolute;
-    top: 8px;
+    top: 50%;
     left: 16px;
     color:#2e2f42;
-    fill: currentColor;
+     transform: translateY(-50%);
+    fill: #2e2f42;
     pointer-events: none;
-    transition: color 250ms ease-in-out;
+    transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .modal-form-input:hover + .modal-form-icon {
 color: #4d5ae5;
 }
 .madal-form-field {
+     margin-bottom: 16px;
 }
 .madal-form-text {
+    display: block;
  font-size: 12px;
 line-height: 1.16667;
 letter-spacing: 0.04em;
@@ -149,9 +159,6 @@ transition: border-color 250ms ease-in-out;
     color:rgba(46, 47, 66, 0.4);
 
 }
-.madal-form-text:focus{
-    border:1px solid #4d5ae5;
-}
 .madal-btm {
 font-weight: 500;
  font-size: 16px;
@@ -161,13 +168,14 @@ font-weight: 500;
     align-items: center;
     border: none;
     justify-content: center;
+   margin-inline: auto;
     border-radius: 4px;
 padding-block: 16px;
 padding-inline: 32px;
 width: 169px;
 height: 56px;
 box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
-background: #4d5ae5;
+background-color: #4d5ae5;
 transition: backgraund-color 250ms ease-in-out;
 
 }
@@ -185,6 +193,7 @@ transition: backgraund-color 250ms ease-in-out;
     background: #4d5ae5;
 }
 .modal-checkbox-labal {
+     margin-bottom: 24px;   
 }
 .checkbox-span{
     font-size: 12px;
@@ -206,7 +215,7 @@ transition: backgraund-color 250ms ease-in-out;
     color: #4d5ae5;
 }
 .checkbox-icon {
-    /* opacity: 0; */
+    opacity: 0;
     position: absolute;
     color: #fff;
 }
