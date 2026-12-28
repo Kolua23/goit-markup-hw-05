@@ -4,14 +4,14 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgb(67, 68, 85,0.4);
+    background: rgba(67, 68, 85,0.4);
     opacity: 0;
     visibility: hidden;
     pointer-events: none ;
     transition: 300ms ease-in-out 300ms;
     transition-property:opacity ,visibility;
 }
-.backdrop.isopen{
+.backdrop.is-open{
      opacity: 1;
     visibility:visible;
     pointer-events:initial ;
@@ -22,9 +22,8 @@
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translateX(-40%);
-    transform: translateY(-70%);
- border-radius: 4px;
+    transform: translateX(-40%) translateY(-70%);
+   border-radius: 4px;
  padding-block: 72px 24px;
  padding-inline: 24px;
 width: 408px;
@@ -32,11 +31,10 @@ height: 582px;
 box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.12), 0 2px 1px 0 rgba(0, 0, 0, 0.2);
 background: #fcfcfc;
  transition: 300ms ease-in-out 0ms;
-    transition-property: transform ,opacity;
+    transition-property: transform;
   }
-.backdrop.isopen .modal{
-     transform: translateX(-40%);
-    transform: translateY(-50%);
+.backdrop.is-open .modal{
+     transform: translateX(-40%) translateY(-50%);
     opacity: 1;
     transition-delay: 300ms;
 }
@@ -53,20 +51,21 @@ background: #e7e9fc;
 display: inline-flex;
 align-items: center;
 justify-content: center;
-transition: color ,border 250ms ease-in-out;
+transition: color ,border,background-color 250ms ease-in-out;
 
 }
 .modal-btn svg{
-    color: black;
+    color: #2e2f42;
   fill: currentColor;
 }
-.modal-btn:hover {
+.modal-btn:hover,
+.modal-btn:focus {
 border: 1px solid #404bbf;
 background: #404bbf;
 }
 .modal-btn:hover svg,
 .modal-btn:focus svg{
-    color: #e7e9fc;
+    color: #fff;
 }
 .madal-p {
 font-weight: 500;
@@ -81,12 +80,14 @@ color: #2e2f42;
     display: flex;
     align-items: center;
     justify-content: flex-start;
+    margin-top: 16px;
     
 }
 .modal-formfield {
     margin-top: 24px;
 }
 .modal-form-label {
+    margin-top: 4px;
     font-size: 12px;
     line-height: 1.16667;
     letter-spacing: 0.04em;
@@ -97,6 +98,10 @@ color: #2e2f42;
     margin-bottom: 8px;
 }
 .modal-form-input {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
     
 border: 1px solid rgba(46, 47, 66, 0.4);
 border-radius: 4px;
@@ -114,10 +119,11 @@ transition: border 250ms ease-in-out;
 .modal-form-icon {
     position: absolute;
     top: 8px;
-    left: 8px;
+    left: 16px;
     color:#2e2f42;
     fill: currentColor;
     pointer-events: none;
+    transition: color 250ms ease-in-out;
 }
 .modal-form-input:hover + .modal-form-icon {
 color: #4d5ae5;
@@ -128,25 +134,32 @@ color: #4d5ae5;
  font-size: 12px;
 line-height: 1.16667;
 letter-spacing: 0.04em;
+color: #434455;
 border: 1px solid rgba(46, 47, 66, 0.4);
 border-radius: 4px;
 padding-block: 8px;
 padding-inline: 16px;
-width: 360px;
+width: 100%;
 height: 120px;
 resize: none;
 outline: transparent;
+transition: border-color 250ms ease-in-out;
 }
 .madal-form-text::placeholder{
-    color: #8e8f99;
+    color:rgba(46, 47, 66, 0.4);
 
 }
 .madal-form-text:focus{
-    border:1px solid #404bbf;
+    border:1px solid #4d5ae5;
 }
 .madal-btm {
+font-weight: 500;
+ font-size: 16px;
+ line-height: 1.5;
+  letter-spacing: 0.04em;
     display: flex;
     align-items: center;
+    border: none;
     justify-content: center;
     border-radius: 4px;
 padding-block: 16px;
@@ -155,9 +168,11 @@ width: 169px;
 height: 56px;
 box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
 background: #4d5ae5;
+transition: backgraund-color 250ms ease-in-out;
 
 }
-.madal-btm:hover{
+.madal-btm:hover,
+.modal-btn:focus{
      background-color: #404bbf;
 }
 .madal-form-checkbox {
@@ -172,17 +187,26 @@ background: #4d5ae5;
 .modal-checkbox-labal {
 }
 .checkbox-span{
+    font-size: 12px;
+    line-height: 1.17;
+     letter-spacing: 0.04em;
+      color: #8e8f99;
     
     display: inline-flex;
     align-items: center;
     justify-content: center;
     
-    width: 20px;
-    height: 20px;
-    border:1px solid #2e2f42;
-    border-radius: 6px;
+    width: 16px;
+    height: 16px;
+    border:1px solid rgba(46, 47, 66, 0.4);
+    border-radius: 2px;
+    transition: background-color 250ms ease-in-out ;
+}
+.checkbox-span span a{
+    color: #4d5ae5;
 }
 .checkbox-icon {
+    /* opacity: 0; */
     position: absolute;
     color: #fff;
 }
