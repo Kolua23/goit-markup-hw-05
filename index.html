@@ -457,18 +457,27 @@
 
                     <div class="madal-form-field">
                         <label class="modal-form-label" for="user_comment">Comment</label>
-                        <textarea class="madal-form-text" id="user_comment" name="user_comment"
-                            placeholder="Text input">
-                         </textarea>
+                        <textarea class="madal-form-text" 
+                        id="user_comment"
+                         name="user_comment"
+                        placeholder="Text input"
+                        cols="5"
+                        ></textarea>
                     </div>
-                    <div class="madal-form-field">
-                        <input type="checkbox" name="user_policy" id="user_policy">
-                        <label for="user_policy">
-                            I accept theterms and conditions of the
-                       <a href="" target="_blank" rel="nn">Privacy Policy</a>
+             
+                    <div class="madal-form-checkbox">
+                        <input class="checkbox sr-only" type="checkbox" name="user_policy" id="user_policy" />
+                        <label class="checkbox-labal" for="user_policy">
+                            <span class="checkbox-span">
+                                <svg class="checkbox-icon" width="9" height="7">
+                                    <use href="./images/icons.svg#check-mark" />
+                                </svg>
+                            </span>
+                            <span>I accept the terms and conditions of the <a href="#">Privacy Policy</a></span>
                         </label>
-                    </div>
-                    
+                    </div> 
+
+
                     <button class="madal-btm" type="submit">Send</button>
 
 
