@@ -179,7 +179,7 @@ transition:  background-color 250ms ease-in-out;
 
 }
 .madal-btm:hover,
-.modal-btm:focus{
+.madal-btm:focus{
      background-color: #404bbf;
 }
 .madal-form-checkbox {
@@ -188,8 +188,8 @@ transition:  background-color 250ms ease-in-out;
     margin-bottom: 24px;
 }
 .checkbox:checked + .checkbox-labal > .checkbox-span {
-    border-color: transparent;
-    background: #4d5ae5;
+ border-color: transparent;
+    background-color: #404bbf;
 }
 .checkbox-labal {
     display: flex;
